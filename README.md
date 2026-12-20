@@ -1,6 +1,16 @@
 # Star Catcher — contoh praktik publikasi
 Game HTML5/Canvas/JavaScript murni, bukan Phaser. Tidak memakai CDN, npm, atau aset berbayar. Semua aset contoh dibuat untuk materi ini.
 
+## Mainkan Online
+- **GitHub Pages:** https://seraphism.github.io/StarCatcher/
+- **Repository GitHub:** https://github.com/seraphism/StarCatcher
+
+## Perubahan
+- Branch `master`: `starScore` diubah dari `10` menjadi `20` (poin per bintang berlipat ganda).
+- Branch `easy-mode`: `speed: 520`, `meteorChance: 0.12`.
+- Branch `boss-mode`: mewarisi `hard-mode` (`spawnEvery: 0.45`, `meteorChance: 0.40`), judul `Boss Mode - Serafim`, `duration: 30`.
+- Branch `demo-mode`: dibuat dari `boss-mode` via `git switch -c demo-mode`.
+
 ## Menjalankan
 Ekstrak ZIP. Buka folder di VS Code lalu jalankan index.html dengan Live Server. Alternatif: `python -m http.server 8000` lalu buka http://localhost:8000. index.html juga dapat dibuka langsung untuk contoh ini.
 
